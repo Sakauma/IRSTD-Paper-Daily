@@ -2,7 +2,7 @@
 layout: default
 ---
 
-## Updated on 2026.12.05
+## Updated on 2026.12.06
 > Usage instructions: [here](./README.md#usage)
 
 ## IRSTD
