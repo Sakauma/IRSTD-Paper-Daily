@@ -1,4 +1,4 @@
-## Updated on 2026.12.11
+## Updated on 2026.12.12
 > Usage instructions: [here](./docs/README.md#usage)
 
 本项目可开启微信和邮箱推送，具体配置请参阅[使用说明](./docs/README.md#usage)。
@@ -14,7 +14,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-08**|**Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection**|Xiang Zhou et.al.|[2612.10663](http://arxiv.org/abs/2612.10663)|null|
+|**2026-12-10**|**IRSTD-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets**|Yimin Fu et.al.|[2612.16212](http://arxiv.org/abs/2612.16212)|null|
+|**2026-12-10**|**Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection**|Xiang Zhou et.al.|[2612.10663](http://arxiv.org/abs/2612.10663)|null|
 |**2026-12-07**|**Saliency-Conditioned Nonlinear Representation Learning for Infrared Small Target Detection**|Yiming Zhu et.al.|[2612.11300](http://arxiv.org/abs/2612.11300)|null|
 |**2026-12-07**|**FuseBack: Fusion-to-Encoder Feedback for RGB-IR Object Detection**|Xianhui Liu et.al.|[2612.11157](http://arxiv.org/abs/2612.11157)|null|
 |**2026-12-07**|**Infrared Anti-Submarine Detection for Underwater Vehicles: A Realistic Benchmark and Methodology**|Guoyi Zhang et.al.|[2612.10532](http://arxiv.org/abs/2612.10532)|null|
@@ -133,7 +134,7 @@
 |**2025-02-20**|**Deep learning based infrared small object segmentation: Challenges and future directions**|Zhengeng Yang et.al.|[2502.14168](http://arxiv.org/abs/2502.14168)|null|
 |**2025-02-02**|**Spatio-Temporal Progressive Attention Model for EEG Classification in Rapid Serial Visual Presentation Task**|Yang Li et.al.|[2502.00730](http://arxiv.org/abs/2502.00730)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261212>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Sakauma/IRSTD-Paper-Daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Sakauma/IRSTD-Paper-Daily/contributors
