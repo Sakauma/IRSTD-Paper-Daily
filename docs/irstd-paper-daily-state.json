@@ -1,6 +1,6 @@
 {
   "last_successful_update": {
-    "IRSTD": "2026-12-14"
+    "IRSTD": "2026-12-16"
   },
   "wechat_notification": {
     "initialized": true,
@@ -123,18 +123,19 @@
         "2611.25724": "c708b6de0d8eb0c8fc7dfa9a2a4802ce4ebb08795ab6dc5c1d00b08ffd0b60f7",
         "2612.11300": "42f5d387ba4fb528e49e2aa3da0b6f20615a5889b4994e7d5892eff473f941e3",
         "2612.11157": "162c6b87dcde44fd02abdc69f1e038d8a00e2d673cbb0b773d297fb2a2a2feab",
-        "2612.10663": "c4a56aa7b4526b96f6d8a7dea25f87eee2666c981946a8c6467cbccdad65e8aa",
+        "2612.10663": "5af19f9e0639dd53236f8a79fa7ca63ff527c70e875de0f9c8b99db33c46a0d6",
         "2612.10532": "90f96d197b5701fd39bf6b01db4e220fcc8d702bf74ea6e23f64593fdb787dfd",
         "2612.09646": "23b901d06f1b4c6d85ce8f500ac90acb786fb50750f317bd6b3e15e6ab19c9ed",
-        "2612.16212": "0197b2fc806dd645b9cafa0310f7e9d58b0d51e8f260ba1425e6fc7fabc83ada"
+        "2612.16212": "0197b2fc806dd645b9cafa0310f7e9d58b0d51e8f260ba1425e6fc7fabc83ada",
+        "2612.20001": "95911f8bc5e10bf3fe270840222af3ff8b5a5f43383b0ca542f520080f51f8b6"
       }
     },
-    "last_successful_notification": "2026-12-14"
+    "last_successful_notification": "2026-12-16"
   },
   "query_fingerprints": {
     "IRSTD": "78e39cb80174d4120ea1b8340feb6756b7a632e7e462c6a9ca873970bce4df1e"
   },
   "catalog_checksums": {
-    "IRSTD": "139302d4bf521f941771186504cf3e78364767d9f370e684c48be25bd2f0ed16"
+    "IRSTD": "e34489b2d20904ae7fc442559ee6e3f1ddc4a355cda7868d82d5b19b1909c401"
   }
 }

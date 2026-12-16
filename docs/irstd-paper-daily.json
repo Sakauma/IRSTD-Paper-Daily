@@ -1079,7 +1079,7 @@
     },
     "2612.10663": {
       "id": "2612.10663",
-      "publish_date": "2026-12-10",
+      "publish_date": "2026-12-11",
       "title": "Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection",
       "first_author": "Xiang Zhou",
       "authors": "Xiang Zhou, Ruojing Li, Yingqian Wang, Xin Zhang, Xinyi Ying, Huaiyu Chen, Jun Chen",
@@ -1111,6 +1111,15 @@
       "first_author": "Yimin Fu",
       "authors": "Yimin Fu, Songbo Wang, Baicheng Pan, Shangke Ouyang, Zhunga Liu, Michael K. Ng",
       "url": "http://arxiv.org/abs/2612.16212",
+      "code": null
+    },
+    "2612.20001": {
+      "id": "2612.20001",
+      "publish_date": "2026-12-12",
+      "title": "UAVTrack-110k: A Benchmark and Alignment-Tolerant Framework for Misaligned RGB-T Anti-UAV Tracking",
+      "first_author": "Menghao Hu",
+      "authors": "Menghao Hu, Shanheng Liu, Haowei Sun, Yufeng Wang, Shenghui Huang, Xiaoshan Yang, Ke Chen, Changsheng Xu, Ke Lu, Yaowei Wang",
+      "url": "http://arxiv.org/abs/2612.20001",
       "code": null
     }
   }
