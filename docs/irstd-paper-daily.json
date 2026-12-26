@@ -1121,6 +1121,15 @@
       "authors": "Menghao Hu, Shanheng Liu, Haowei Sun, Yufeng Wang, Shenghui Huang, Xiaoshan Yang, Ke Chen, Changsheng Xu, Ke Lu, Yaowei Wang",
       "url": "http://arxiv.org/abs/2612.20001",
       "code": null
+    },
+    "2612.38237": {
+      "id": "2612.38237",
+      "publish_date": "2026-12-23",
+      "title": "Rethinking Domain-Incremental Learning for IRSTD: A Cross-Platform Domain-Variant Channel Decorrelation Method",
+      "first_author": "Yuji Wang",
+      "authors": "Yuji Wang, Ruojing Li, Xiangqian Liu, Rixiang Ni, Zhengxing Long, Yan Zhang, Boyang Li, Hao Chang",
+      "url": "http://arxiv.org/abs/2612.38237",
+      "code": null
     }
   }
 }
