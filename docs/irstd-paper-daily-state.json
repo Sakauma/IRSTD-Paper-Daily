@@ -1,6 +1,6 @@
 {
   "last_successful_update": {
-    "IRSTD": "2026-12-26"
+    "IRSTD": "2026-12-27"
   },
   "wechat_notification": {
     "initialized": true,
@@ -131,7 +131,7 @@
         "2612.38237": "a126116ea174c690afcba0786681835ea59bfeaed8c84c3e5c54f2af7ae7b3d3"
       }
     },
-    "last_successful_notification": "2026-12-26"
+    "last_successful_notification": "2026-12-27"
   },
   "query_fingerprints": {
     "IRSTD": "78e39cb80174d4120ea1b8340feb6756b7a632e7e462c6a9ca873970bce4df1e"
