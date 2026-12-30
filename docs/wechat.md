@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-> Updated on 2026.12.27
+> Updated on 2026.12.30
 > Usage instructions: [here](./README.md#usage)
 
 <details>
@@ -15,9 +15,10 @@
 
 ## IRSTD
 
+- 2026-12-28, **UAVTrack-110k: A Benchmark and Alignment-Tolerant Framework for Misaligned RGB-T Anti-UAV Tracking**, Menghao Hu et.al., Paper: [http://arxiv.org/abs/2612.20001](http://arxiv.org/abs/2612.20001)
+- 2026-12-26, **Infrared Small Target Tracking under Arbitrary One-to-Many Separation**, Fei Feng et.al., Paper: [http://arxiv.org/abs/2612.42811](http://arxiv.org/abs/2612.42811), Code: **[https://github.com/feifeng3989/SepTracker](https://github.com/feifeng3989/SepTracker)**
 - 2026-12-23, **Rethinking Domain-Incremental Learning for IRSTD: A Cross-Platform Domain-Variant Channel Decorrelation Method**, Yuji Wang et.al., Paper: [http://arxiv.org/abs/2612.38237](http://arxiv.org/abs/2612.38237)
 - 2026-12-22, **IRST-Agent: From Visual Perception to Interactive Cognition of Infrared Small Targets**, Yimin Fu et.al., Paper: [http://arxiv.org/abs/2612.16212](http://arxiv.org/abs/2612.16212)
-- 2026-12-12, **UAVTrack-110k: A Benchmark and Alignment-Tolerant Framework for Misaligned RGB-T Anti-UAV Tracking**, Menghao Hu et.al., Paper: [http://arxiv.org/abs/2612.20001](http://arxiv.org/abs/2612.20001)
 - 2026-12-11, **Asymmetric Temporal Modulation Distillation for Streaming Multi-Frame Infrared Small Target Detection**, Xiang Zhou et.al., Paper: [http://arxiv.org/abs/2612.10663](http://arxiv.org/abs/2612.10663)
 - 2026-12-07, **Saliency-Conditioned Nonlinear Representation Learning for Infrared Small Target Detection**, Yiming Zhu et.al., Paper: [http://arxiv.org/abs/2612.11300](http://arxiv.org/abs/2612.11300)
 - 2026-12-07, **FuseBack: Fusion-to-Encoder Feedback for RGB-IR Object Detection**, Xianhui Liu et.al., Paper: [http://arxiv.org/abs/2612.11157](http://arxiv.org/abs/2612.11157)
