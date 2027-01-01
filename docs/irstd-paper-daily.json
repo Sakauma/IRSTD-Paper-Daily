@@ -1140,6 +1140,15 @@
       "url": "http://arxiv.org/abs/2612.42811",
       "code": "https://github.com/feifeng3989/SepTracker",
       "code_source": "arxiv_metadata"
+    },
+    "2612.46534": {
+      "id": "2612.46534",
+      "publish_date": "2026-12-29",
+      "title": "Seeing the Unseen: Harnessing the Contextual Potential of SAM3 for Infrared Small Target Detection via Attribute Evidence",
+      "first_author": "Wen Guo",
+      "authors": "Wen Guo, Fulong Cai, Wuzhou Quan, Mingqiang Wei",
+      "url": "http://arxiv.org/abs/2612.46534",
+      "code": null
     }
   }
 }
